@@ -1,0 +1,42 @@
+青島八大關 · 海濱漫遊
+
+Three.js r187
+https://threejs.org/
+MIT. See three-LICENSE.txt.
+
+Noto Serif TC, Noto Sans TC and Noto Sans SC, subsets
+https://fonts.google.com/noto/specimen/Noto+Serif+TC
+https://fonts.google.com/noto/specimen/Noto+Sans+TC
+https://fonts.google.com/noto/specimen/Noto+Sans+SC
+SIL Open Font License 1.1. See fonts/notoseriftc-OFL.txt, fonts/notosanstc-OFL.txt
+and fonts/notosanssc-OFL.txt.
+
+Poly Haven materials, sky and coastal scans
+CC0 1.0, https://polyhaven.com/license
+The rock meshes were simplified and the textures encoded in WebP for the web.
+
+Rob Tuytel
+https://polyhaven.com/a/large_sandstone_blocks_01
+https://polyhaven.com/a/castle_brick_07
+https://polyhaven.com/a/bark_brown_02
+https://polyhaven.com/a/coast_sand_01
+
+Rob Tuytel & Rico Cilliers
+https://polyhaven.com/a/coast_rocks_03
+https://polyhaven.com/a/coast_land_rocks_02
+
+Dario Barresi & Dimitrios Savva
+https://polyhaven.com/a/rock_wall_06
+
+Amal Kumar
+https://polyhaven.com/a/clay_roof_tiles_02
+https://polyhaven.com/a/stone_pavers
+
+Charlotte Baglioni
+https://polyhaven.com/a/grass_ground
+
+Dimitrios Savva
+https://polyhaven.com/a/seaside_rock
+
+Sergej Majboroda & Jarod Guest
+https://polyhaven.com/a/sunflowers_puresky

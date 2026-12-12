@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#263b3b" />
+    <meta
+      name="description"
+      content="沿太平灣走入青島八大關。自由漫步花石樓、居庸關路、公主樓與第二海水浴場，聽海風，賞秋色。"
+    />
+    <link rel="icon" type="image/svg+xml" href="./emblem.svg" />
+    <link rel="preload" href="./fonts/serif.ttf" as="font" type="font/ttf" crossorigin />
+    <title>青島八大關 · 海濱漫遊</title>
+  </head>
+  <body>
+    <main id="experience">
+      <canvas
+        id="view"
+        aria-label="青島八大關 3D 互動景觀。使用 WASD 移動、拖曳環視，按問號鍵查看操作說明。"
+        tabindex="0"
+      ></canvas>
+      <div id="vignette"></div>
+      <div id="joystick" hidden><span></span></div>
+      <div id="hud">
+        <header class="top">
+          <div class="brand">
+            <img src="./emblem.svg" width="57" height="57" alt="" />
+            <div>
+              <h1>青島八大關</h1>
+              <div class="subtitle">QINGDAO · BADAGUAN</div>
+            </div>
+          </div>
+          <div class="controls">
+            <div class="chooser">
+              <button
+                id="time"
+                class="glass"
+                aria-controls="times"
+                aria-expanded="false"
+                aria-label="午後，切換時段"
+              >
+                <span data-icon="sun" class="time-symbol"></span>
+                <span class="time-name">午後</span>
+                <span data-icon="down"></span>
+              </button>
+              <div id="times" hidden role="group" aria-label="選擇時段"></div>
+            </div>
+            <button
+              id="sound"
+              class="glass round"
+              aria-pressed="false"
+              aria-label="開啟環境音"
+              data-tip="開啟環境音"
+            >
+              <span data-icon="muted"></span>
+            </button>
+            <button id="photo" aria-haspopup="dialog" class="glass round" aria-label="拍照" data-tip="拍照">
+              <span data-icon="camera"></span>
+            </button>
+            <button id="full" class="glass round" aria-label="全螢幕" data-tip="全螢幕">
+              <span data-icon="expand"></span>
+            </button>
+          </div>
+        </header>
+        <div class="compass-wrap">
+          <button id="compass" aria-label="朝向北方" data-tip="朝向北方"></button>
+        </div>
+        <footer class="bottom">
+          <div class="spot">
+            <button class="place" id="place" aria-haspopup="dialog" aria-label="查看景點資訊">
+              <span class="place-total">
+                <span data-icon="pin"></span>
+                <b id="num">01</b>
+                <i></i>
+                04
+              </span>
+              <span id="place-name" aria-live="polite">花石樓</span>
+            </button>
+            <div class="arrows">
+              <button id="prev" class="round" aria-label="上一個景點"><span data-icon="left"></span></button>
+              <button id="next" class="round" aria-label="下一個景點"><span data-icon="right"></span></button>
+            </div>
+          </div>
+          <button id="instructions" aria-label="操作說明" data-tip="操作說明" aria-haspopup="dialog">
+            <span class="desktop-hint">
+              <kbd>W</kbd>
+              <kbd>A</kbd>
+              <kbd>S</kbd>
+              <kbd>D</kbd>
+              <span>移動</span>
+            </span>
+            <i class="desktop-hint"></i>
+            <span class="desktop-hint">
+              <span data-icon="mouse"></span>
+              拖曳環視
+            </span>
+            <i class="desktop-hint"></i>
+            <span class="desktop-hint">
+              <kbd>Q</kbd>
+              <kbd>E</kbd>
+              <span>升降</span>
+            </span>
+            <span class="hint-help" data-icon="help"></span>
+          </button>
+          <button id="map" class="glass" aria-haspopup="dialog">
+            <span data-icon="map"></span>
+            導覽地圖
+          </button>
+        </footer>
+        <button id="exit-clean" class="glass round" hidden aria-label="顯示介面">
+          <span data-icon="eye"></span>
+        </button>
+      </div>
+      <div id="toast" role="status"></div>
+      <div id="fade"></div>
+      <dialog id="panel" aria-labelledby="dialog-title">
+        <button class="round close" aria-label="關閉"><span data-icon="close"></span></button>
+        <div id="panel-content"></div>
+      </dialog>
+      <div id="loading" role="status" aria-label="載入景觀">
+        <img src="./emblem.svg" width="70" height="70" alt="" />
+        <div>青島八大關</div>
+        <span>QINGDAO · BADAGUAN</span>
+        <div class="loading-line"></div>
+      </div>
+    </main>
+    <noscript>請開啟 JavaScript 以進入互動景觀。</noscript>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
